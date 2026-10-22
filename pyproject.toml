@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "server2feishu"
+version = "0.1.0"
+description = "可插拔的服务器监控报告推送到飞书"
+requires-python = ">=3.11"
+
+[project.scripts]
+server2feishu = "server2feishu.cli:main"
+
+[tool.setuptools]
+packages = ["server2feishu", "server2feishu.notifiers"]
